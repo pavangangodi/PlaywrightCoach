@@ -1,0 +1,28 @@
+{
+  "name": "playwright-interview-coach",
+  "version": "1.0.0",
+  "description": "Full-stack AI interview simulator for Playwright automation interviews.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build && node server/dev.js",
+    "build": "vite build",
+    "preview": "vite build && node server/index.js"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.7.4",
+    "@vitejs/plugin-react": "^5.0.4",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.19.2",
+    "lucide-react": "^0.468.0",
+    "openai": "^4.104.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.5"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
+  }
+}
